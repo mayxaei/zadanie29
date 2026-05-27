@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zadanie 29</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Zadanie 29</h1>
+    <form name="formularz">
+        <h3>Rozmiar pizzy:</h3>
+        <select name="rozmiar">
+            <option value="15">Mała</option>
+            <option value="25">Średnia</option>
+            <option value="35">Duża</option>
+        </select>
+        <h3>Dodatki:</h3>
+        Ser <input type="checkbox" name="ser" value="5"><br>
+        Pieczarki <input type="checkbox" name="pieczarki" value="4"><br>
+        Szynka <input type="checkbox" name="szynka" value="6"><br>
+        Oliwki <input type="checkbox" name="oliwki" value="3"><br>
+        <h3>Ilość pizz:</h3>
+        <input type="number" name="ilosc">
+        <h3>Adres dostawy:</h3>
+        <input type="text" name="adres">
+        <button onclick="oblicz()">Zamów</button>
+        <div id="wynik"></div>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
